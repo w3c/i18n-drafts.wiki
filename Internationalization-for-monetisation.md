@@ -13,7 +13,7 @@ It's essentially a Quality approach: one that sees you taking action early in th
 ### Unicode
 Fundamental to internationalization is ensuring that your product supports text in any writing system of the world. You should ensure that your product is built on the universal character set, Unicode. This means not only the HTML page that you serve to your user, but all the backend databases, content management systems, scripts, and so forth.  There are plenty of examples of beautiful user interfaces that handle deftly any language that you need, but that return gobbledegook after the data has been processed behind the scenes.
 
-###Text direction
+### Text direction
 Did you know that the most widely used writing system in the world after the Latin script is Arabic.  The script is used for many languages, often with variations in the way that vowels are represented, or with slightly different repertoires.  But what all these languages have in common is that they are read predominantly from right to left.  This also has implications for layout: things such as table columns, spreadsheets, graphs, cascading menus, and even web page layout, are normally mirror-images of content produced in English. So instead of using values like 'left' and 'right' in your style sheet, you should use logical values such as 'start' and 'end': that way, when the direction of a page changes, the mirroring happens automatically and without the need for the translator to mess with your code.
 
 Actually, it's even more complicated than that.  Arabic mixes right-to-left and left-to-right text on the same line, and it is important to be able to control the direction of the surrounding context for that to work properly. It's also important to handle data strings in a way that preserves information about their base direction, so that when they are used on the user interface they don't look mangled.
@@ -21,5 +21,19 @@ Actually, it's even more complicated than that.  Arabic mixes right-to-left and 
 And it's not just Arabic. Right-to-left writing is used for Hebrew, for south Asian languages such as Dhivehi (Maldivian) and Rohingya, and for fast-growing African scripts such as Adlam and N'Ko.
 
 ![](https://www.w3.org/standards/webdesign/bidi.png)
+
+### Names, addresses, and such
+
+If you are dealing with HTML forms or creating databases for information relating to people's names and addresses, you will need to consider how to enable the many different approaches to formatting data that exist around the world. 
+
+In some countries people only use a single name, or write their name using the family then given order. They may have single letter names, or very long names.  Street addresses in Japanese go from the general (country or prefecture) to the specific (house location) from top to bottom, and there are plenty of variations on that theme. (In fact, Japanese homes typically don't have house numbers at all.)
+
+You'll need to consider how you'll cope with acquiring and storing this kind of data (and many others, with region-specific approaches).  The more you can make your system flexible up-front, the easier a time you'll have when you want to support people in a new locale.
+
+Oh, and by the way, these people don't speak or write in English, and they tend to sort their data in very different ways, so you'll also need to figure out whether that's going to cause a problem for your backstore or back office, and put plans in place to address it as you localise.
+
+### Time zones
+
+You may also need to support alternative calendars, time zones and daylight savings, in both native plus transliterated forms, etc.  Did you know that there are numerous countries around the world that have local calendars, and use them on a regular basis.  Birth dates are typically recorded in the Imperial calendar in Japan, and newspapers in Thailand usually carry the date in the Buddhist calendar (the Western year 2021 is 2564 in Thailand).
 
 
