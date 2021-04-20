@@ -46,5 +46,5 @@ For example, symbolism can be culture-specific. The check mark means correct or 
 
 If you want your product to appeal to users, you'll need to be using content management systems that give you the ability to flex colours, layout, and information structures, as well as introducing local colour. But you'll also need to ensure that you are not hard-coding graphics or images that offend or alienate users in another region.
 
-And then there are quite fundamental questions for monetisation applications.  Is the community one that is familiar with credit card transactions?  Does the population you want to reach have access to sufficient bandwidth or even the internet to make your application easy to use?  And remember that a large majority of users these days interface with the Web via mobile devices.
+And then there are quite fundamental questions for monetisation applications.  Is the community one that is familiar with credit card transactions?  Does the population you want to reach have access to sufficient bandwidth or even the internet when they need to use your application? Do the banking or other systems that your application interacts with support the language of the user? And remember that a large majority of users these days interface with the Web via mobile devices.
 
