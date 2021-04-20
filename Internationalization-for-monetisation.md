@@ -48,3 +48,12 @@ If you want your product to appeal to users, you'll need to be using content man
 
 And then there are quite fundamental questions for monetisation applications.  Is the community one that is familiar with credit card transactions?  Does the population you want to reach have access to sufficient bandwidth or even the internet when they need to use your application? Do the banking or other systems that your application interacts with support the language of the user? And remember that a large majority of users these days interface with the Web via mobile devices.
 
+And have you taken into account local regulatory and legal considerations in the various territories your application will reach to?
+
+### And then localise
+
+The things we have discussed so far all need some attention and preparation _while you are planning and building your application_.  Otherwise, you could be building barriers for yourself when you come to the exciting phase which is the translation and adaptation of your product for various local languages and locales.
+
+The localisation phase is where you actually adapt for different users.  Internationalisation means forseeing and planning for that phase from the earliest possible moment, so that not only are you ready when the time comes, but you can avoid digging yourself into pit holes that may be costly to get out of later on down the line.
+
+
