@@ -50,7 +50,7 @@ And have you taken into account local regulatory and legal considerations in the
 
 ## And then localise
 
-The things we have discussed so far all need some attention and preparation _while you are planning and building your application_.  Otherwise, you could be building barriers for yourself when you come to the exciting phase which is the translation and adaptation of your product for various local languages and locales.
+The things we have discussed so far all need some attention and preparation _while you are planning and building your application_.  Otherwise, you could be, instead, building barriers for yourself when it comes to the exciting phase where you translate and adapt your product for various local languages and markets.
 
 The localisation phase is where you actually adapt for different users.  Internationalisation means forseeing and planning for that phase from the earliest possible moment, so that not only are you ready when the time comes, but you can avoid digging yourself into pit holes that may be costly to get out of later on down the line.
 
