@@ -36,4 +36,15 @@ Oh, and by the way, these people don't speak or write in English, and they tend 
 
 You may also need to support alternative calendars, time zones and daylight savings, in both native plus transliterated forms, etc.  Did you know that there are numerous countries around the world that have local calendars, and use them on a regular basis.  Birth dates are typically recorded in the Imperial calendar in Japan, and newspapers in Thailand usually carry the date in the Buddhist calendar (the Western year 2021 is 2564 in Thailand).
 
+### Cultural norms & expecations
+
+You'll also want to do some homework in advance about the cultural preferences and habits of the marketplaces where you want your application to be used, and choose flexible content design technologies and processes so that you can later support others.
+
+For example, symbolism can be culture-specific. The check mark means correct or OK in many countries, but in some countries,  such as Japan, it can be used to mean that something is _incorrect_. Japanese localizers may need to convert check marks to circles (their symbol for 'correct') as part of the localization process.
+
+![](https://www.w3.org/standards/webdesign/yesno.png)
+
+If you want your product to appeal to users, you'll need to be using content management systems that give you the ability to flex colours, layout, and information structures, as well as introducing local colour. But you'll also need to ensure that you are not hard-coding graphics or images that offend or alienate users in another region.
+
+And then there are quite fundamental questions for monetisation applications.  Is the community one that is familiar with credit card transactions?  Does the population you want to reach have access to sufficient bandwidth or even the internet to make your application easy to use?  And remember that a large majority of users these days interface with the Web via mobile devices.
 
