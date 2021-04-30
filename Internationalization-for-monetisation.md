@@ -63,6 +63,7 @@ Internationalisation means forseeing and planning for that phase from the earlie
 
 
 ## Further reading
+* [Monetisation self-assessment checklist](https://www.w3.org/International/i18n-drafts/techniques/monetisation/)
 * [Getting Started with Internationalization](https://www.w3.org/International/getting-started/)
 * [Internationalization Quick Tips for the Web](https://www.w3.org/International/quicktips/)
 * [Internationalization techniques: Authoring HTML & CSS](https://www.w3.org/International/i18n-drafts/techniques/authoring-html.en)
