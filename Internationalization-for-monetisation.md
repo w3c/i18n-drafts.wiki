@@ -61,3 +61,9 @@ The localisation phase is where you actually adapt for different users.  You cha
 Internationalisation means forseeing and planning for that phase from the earliest possible moment, so that not only are you ready when the time comes, but you can avoid digging yourself into pit holes that may be costly to get out of later on down the line.
 
 
+
+## Further reading
+* [Getting Started with Internationalization](https://www.w3.org/International/getting-started/)
+* [Internationalization techniques: Authoring HTML & CSS](https://www.w3.org/International/i18n-drafts/techniques/authoring-html.en)
+* [W3C Internationalization Checker](https://validator.w3.org/i18n-checker/)
+
