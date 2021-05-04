@@ -52,7 +52,7 @@ And then there are quite fundamental questions for monetisation applications.  I
 
 And have you taken into account local regulatory and legal considerations in the various territories your application will reach to?
 
-## And then localise
+## And _then_ localise
 
 The things we have discussed so far all need some attention and preparation _while you are planning and building your application_.  Otherwise, you could be, instead, building barriers for yourself when it comes to the exciting phase where you translate and adapt your product for various local languages and markets.
 
