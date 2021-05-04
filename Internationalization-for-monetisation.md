@@ -1,4 +1,4 @@
-Access to the Web for All has been a fundamental concern and goal of the World Wide Web Consortium since the beginning, and is a natural requirement for Web-based applications, given that they can be accessed by people around the world. Unfortunately, it is easy to overlook the needs of people from or based in cultures different to your own, or who use different languages or writing systems. If you do, you will build applications and content that, in fact, present barriers to the use of your technology or content for many people around the world.
+Access to the Web for All has been a fundamental concern and goal of the World Wide Web Consortium since the beginning, and is a natural requirement for Web-based applications, given that they can be accessed by people around the world. Unfortunately, it is easy to overlook the needs of people from or based in cultures different to your own, or who use different languages or writing systems. If you do, you will build applications and content that, in fact, present barriers for the use of your technology or content by many people around the world.
 
 ## What is Internationalisation?
 
