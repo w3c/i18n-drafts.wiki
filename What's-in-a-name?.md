@@ -12,7 +12,7 @@ Let's eavesdrop on what they're saying.
 
 **Mohamed**: Yeah, it's probably better because i've had big problems in the past with them not being able to print Arabic properly. But it would get to me a lot easier if i was able to write my name and address in Arabic.
 
-**Enikő**: Ok, here we go again… It asks for my first name.  I always find this confusing.  In Hungary my name is written **Kovács Enikő**.  **Kovács** is the family name. Do they want me to put that first, or what?  I wish they'd write "Family name" and "Given name" instead.
+**Enikő**: Ok, here we go again… It asks for my first name.  I always find this confusing.  In Hungary my name is written **Kovács Enikő**.  **Kovács** is my family name, of course. Do they want me to put that first, or what?  I wish they'd write "Family name" and "Given name" instead.
 
 **Mohamed**: Do you think they'd put them in the right order when they print your name??
 
