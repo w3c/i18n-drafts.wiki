@@ -16,7 +16,7 @@ Let's eavesdrop on what they're saying.
 
 **Mohamed**: Do you think they'd put them in the right order when they print your name??
 
-**Elsa**: You think you have problems. Ha!  I don't even _have_ a family name. **Guðmundsdóttir** just means that i'm the daughter of Guðmund.  You look me up in the Icelandic phone book as **Elsa**.  If they send this to _Ms. Guðmundsdóttir_ that's not going to be very helpful!
+**Elsa**: You think you have problems. Ha!  I don't even _have_ a family name. **Guðmundsdóttir** just means that i'm the daughter of Guðmund.  You look me up in the Icelandic phone book as **Elsa**.  If they send this to **Ms. Guðmundsdóttir** that's not going to be very helpful!
 
 **Isa**: Hey, me too!  In Indonesia i'm just **Isa**. Or **Encik Isa**, which basically means Mr. Isa.
 
