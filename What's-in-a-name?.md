@@ -30,7 +30,7 @@ Let's eavesdrop on what they're saying.
 
 Our valiant bunch struggle on.  But they haven't even got to the bit where they try to fill in their address using a set of small, detailed boxes set up in the order of an English address…
 
-Such are the perils of designing forms that gather information about people's names and addresses in a multilingual and multinational situation. Unfortunately, because the World Wide Web breaks down the barriers of nationality, being overly prescriptive when designing forms often creates a problem.
+Such are the perils of designing forms that gather information about people's names and addresses in a multilingual and multinational situation. Unfortunately, because the World Wide Web breaks down the barriers of nationality, being overly prescriptive when designing forms often makes it difficult for users to enter data in a way that is appropriate to their culture and circumstances.
 
 Find out more about how people's names can vary, and get some guidance on dealing with that by reading the W3C article, [Personal names around the world](https://www.w3.org/International/questions/qa-personal-names).
 
