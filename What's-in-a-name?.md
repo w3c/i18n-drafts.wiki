@@ -1,3 +1,8 @@
+## _**This has been posted [here](https://community.webmonetization.org/r12a/what-s-in-a-name-26hc)**_
+
+
+
+
 A group of students from around the world have been taking an English language course in London and over time have become great friends. They get together one lunchtime to fill in a form. It allows them to register online for a service that will send on their graduation certificates once they have returned to their home country.
 
 The HTML form starts out like this:
